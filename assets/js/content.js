@@ -220,6 +220,19 @@ const SITE = {
   // Set published: false for drafts. Publish only verified, playable recordings.
   projectVideos: [
     {
+      title: "Mother–child UAV aerial charging",
+      category: "In-flight recharging",
+      duration: "8 min 40 s",
+      src: "assets/media/demos/mother-child-aerial-charging-v1.mp4",
+      poster: "assets/media/demos/mother-child-aerial-charging-v1.jpg",
+      captions: "assets/media/demos/mother-child-aerial-charging-v1.vtt",
+      authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
+      chapters: [{time: 0, title: "Survey"}, {time: 90, title: "Rendezvous"}, {time: 120, title: "Capture"}, {time: 140, title: "Carry and charge"}, {time: 495, title: "Release"}, {time: 510, title: "Energy audit"}],
+      transcript: ["The battery-powered child takes off and flies the survey route; playback is accelerated.", "The hydrogen fuel-cell mother closes the separation to a rendezvous on the child's path.", "Vision-guided approach, alignment and descent end in electro-permanent-magnet capture.", "Docked, the mother carries and charges the child while wind and turbulence are raised.", "The child is released, separates and resumes its survey; the mother returns to land.", "The energy audit and strategy comparison are shown at the end of the run."],
+      description: "A complete survey mission in the browser-based mother–child simulator: a 600 kg, eight-rotor hydrogen fuel-cell mother meets a 50 kg Li-ion child (24S, 45 Ah) on its route, captures it with an electro-permanent-magnet dock, and charges it in flight before release. The 6-DOF, 1 kHz model shows docking telemetry, the docking-interface offset, powertrain traces and an integrated energy audit.",
+      recording: "Screen recording of the web simulator captured on 23 November 2026 (survey mission, automatic lowest time + hydrogen cost strategy). Playback was switched between 1×, 4× and maximum speed; the model clock, about 26 simulated minutes, stays on screen. The logged capture had a 29 mm touchdown offset and charging began at 32.0 % child SoC. Mean wind (4.5 to 11.8 m/s) and turbulence were adjusted live during the docked phase. This is a software demonstration, not a calibrated flight model or hardware test."
+    },
+    {
       title: "Renewable hydrogen production",
       category: "HYDROGRID AEM",
       duration: "60 seconds",
