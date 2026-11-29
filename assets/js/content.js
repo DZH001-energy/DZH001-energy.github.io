@@ -220,6 +220,19 @@ const SITE = {
   // Set published: false for drafts. Publish only verified, playable recordings.
   projectVideos: [
     {
+      title: "Hydrogen leak inspection robot",
+      category: "Isaac Sim digital twin",
+      duration: "3 min 13 s",
+      src: "assets/media/demos/h2-leak-inspection-robot-v1.mp4",
+      poster: "assets/media/demos/h2-leak-inspection-robot-v1.jpg",
+      captions: "assets/media/demos/h2-leak-inspection-robot-v1.vtt",
+      authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
+      chapters: [{time: 0, title: "Patrol"}, {time: 16, title: "Hydrogen room"}, {time: 40, title: "Leak search"}, {time: 116, title: "Valve closure"}, {time: 134, title: "Return"}, {time: 150, title: "Charging"}, {time: 176, title: "Room details"}],
+      transcript: ["The mobile manipulator leaves its charging pad and starts a patrol loop around the electrolyser.", "Cutaway view of the hydrogen room: electrolyser skid, buffer tank, wall piping, extract fans and ceiling detectors.", "Hydrogen is detected; the robot samples each reachable flange with the gripper-mounted sensor.", "The gripper pushes the lever of ball valve V-H2-01 closed and the modelled plume shrinks.", "The leak is confirmed isolated and the robot drives back along the aisle.", "The robot reverses onto the wireless charging pad and charging starts.", "Room details: extract fans, hydrogen warning signs and the Fuel Cell Lab plaque."],
+      description: "A WHEELTEC R680A mobile manipulator modelled in NVIDIA Isaac Sim inside an alkaline electrolysis hydrogen room. The robot patrols the electrolyser, samples reachable flanges with a gripper-mounted hydrogen sensor, closes the upstream lever ball valve and returns to a wireless charging pad. Ceiling detectors, tiered gas alarms and two-zone ventilation complete the safety model.",
+      recording: "Screen recording of an Isaac Sim 6.2.0 run (PhysX dynamics, RTX rendering) captured on 29 November 2026, small-leak case with a 0.1 mm hole at flange F-H2-03. Camera views were selected manually and the recording was edited for length; the mission clock is not shown. Translucent red surfaces mark modelled hydrogen iso-concentrations. Gas dispersion and ventilation use screening models rather than CFD, the valve lever follows the gripper in assisted mode, and some chassis dimensions are estimated from photographs. This is a software demonstration, not a hardware test."
+    },
+    {
       title: "Mother–child UAV aerial charging",
       category: "In-flight recharging",
       duration: "8 min 40 s",
