@@ -6,3 +6,5 @@
 .hero-copy,.hero-visual{min-width:0}
 @media(max-width:850px){.hero h1 br:nth-of-type(2){display:initial}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+/* Project descriptions: justified, with English hyphenation to avoid wide gaps. */
+.video-summary, #video-dialog-description { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
