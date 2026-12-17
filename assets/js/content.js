@@ -261,15 +261,15 @@ const SITE = {
     {
       title: "Robotic fuel-cell experimentation",
       category: "Autonomous PEMFC lab",
-      duration: "60 seconds",
-      src: "assets/media/demos/pemfc-autonomous-lab-professional-v8.mp4",
-      poster: "assets/media/demos/pemfc-autonomous-lab-professional-v8.jpg",
-      captions: "assets/media/demos/pemfc-autonomous-lab-professional-v8.vtt",
+      duration: "49 seconds",
+      src: "assets/media/demos/pemfc-autonomous-lab-professional-v9.mp4",
+      poster: "assets/media/demos/pemfc-autonomous-lab-professional-v9.jpg",
+      captions: "assets/media/demos/pemfc-autonomous-lab-professional-v9.vtt",
       authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
-      chapters: [{time: 0, title: "Engagement"}, {time: 8, title: "Load adjustment"}, {time: 20, title: "Response"}, {time: 30, title: "Shutdown"}, {time: 35, title: "Valve closure"}, {time: 50, title: "Release"}],
-      transcript: ["The gripper engages the load-adjustment knob.", "The robot increases the current demand from 1 A to 2 A.", "Simulated current and stack voltage show the response to the load change.", "Separate shutdown run - load removal precedes valve closure.", "The robot turns the valve handle towards the closed position.", "Valve-status feedback indicates closure before gripper release."],
-      description: "A robotic-arm testbed model for fuel-cell experimentation. Close-up views connect gripper and valve actions, load adjustment and electrical feedback within a native Simulink co-simulation.",
-      recording: "Recorded from the local PEMFC Autonomous Lab V21 software on 25 October 2026. Highlights combine separate sessions: robot-operated load-knob adjustment from 1 A to 2 A, electrical feedback, and an unloaded shutdown with valve closure and gripper release. Accelerated sections are labelled. Robot, valve and sensor dynamics require physical calibration; this is not a completed optimisation benchmark."
+      chapters: [{time: 0, title: "Overview"}, {time: 2, title: "Open hydrogen valve"}, {time: 8, title: "Rail transfer"}, {time: 12, title: "Grasp load knob"}, {time: 18, title: "Load steps"}, {time: 29, title: "Release and return"}, {time: 38, title: "Close hydrogen valve"}],
+      transcript: ["Robot opens the manual hydrogen valve", "Linear rail carries the arm to the load station", "Wrist camera locates the load knob; the gripper closes on it", "Stack holds 2 A; the wrist camera reads the instrument display", "Stack holds 4 A; the wrist camera reads the instrument display", "Stack holds 6 A; the wrist camera reads the instrument display", "Load switched off before the gripper releases the knob", "Linear rail returns the arm to the hydrogen station", "Robot turns the hand valve back to close the hydrogen supply"],
+      description: "An ABB IRB 1200 arm on a linear rail runs a complete experiment on an air-cooled PEM fuel-cell bench. The arm opens the hydrogen hand valve, travels to the electronic load, steps the current through 2, 4 and 6 A and closes the valve again, while a Simulink stack model returns current, voltage and hydrogen flow.",
+      recording: "One continuous Unity–Simulink co-simulation run of 118 s model time, rendered frame by frame and shown at 3× (6× during rail transfers)."
     },
     {
       title: "Hybrid hydrogen UAV co-simulation",

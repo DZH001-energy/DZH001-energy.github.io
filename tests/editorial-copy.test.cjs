@@ -20,10 +20,12 @@ assert.match(read('index.html'), /About the Author/);
 assert.match(read('assets/js/render.js'), /Email the Author/);
 assert.equal(site.profile.title, 'Senior Research Engineer I');
 assert.ok(site.about.areas.includes('Artificial intelligence'), 'Keep genuine research disciplines');
-assert.equal(site.projectVideos.length, 3);
+assert.equal(site.projectVideos.length, 5);
 assert.deepEqual(Array.from(site.projectVideos, v => path.basename(v.src)), [
+  'h2-leak-inspection-robot-v3.mp4',
+  'mother-child-aerial-charging-v1.mp4',
   'hydrogrid-aem-professional-v7.mp4',
-  'pemfc-autonomous-lab-professional-v8.mp4',
+  'pemfc-autonomous-lab-professional-v9.mp4',
   'hybrid-uav-cinematic-v8.mp4'
 ]);
 for (const video of site.projectVideos) {

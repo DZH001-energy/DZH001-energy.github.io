@@ -46,7 +46,7 @@ for (const count of [0, 1, 3, 6, 9]) {
   }
 }
 render([...entries, {...entries[0], published: false}, {title: 'Not yet recorded'}, null]);
-assert.equal(grid.children.length, 3, 'Drafts must not produce blank players');
+assert.equal(grid.children.length, entries.length, 'Drafts must not produce blank players');
 assert.equal(grid.querySelectorAll('p').filter(p => p.className === 'project-video__authors').length, 0,
   'Author credits belong inside the videos, not below the project cards');
 assert.ok(grid.querySelectorAll('p').every(p => !p.textContent.includes('Dr. Bin Miao')),
@@ -62,19 +62,19 @@ assert.equal(error.hidden, false);
 assert.doesNotMatch(error.textContent, /MP4 link/i, 'Error messages must not point to removed links');
 first.events.loadeddata();
 assert.equal(error.hidden, true);
-assert.equal(grid.querySelectorAll('track').length, 3);
+assert.equal(grid.querySelectorAll('track').length, entries.length);
 const external = {title: 'AIone Lab', href: 'https://aionelab.com/about/#our-team', linkLabel: 'View team profile', topics: ['Automation']};
 render(entries, [external, {...external, href: 'javascript:alert(1)'}, {...external, published: false}, null]);
-assert.equal(grid.children.length, 4);
-assert.equal(grid.querySelectorAll('video').length, 3, 'External cards must not create fake video players');
+assert.equal(grid.children.length, entries.length + 1);
+assert.equal(grid.querySelectorAll('video').length, entries.length, 'External cards must not create fake video players');
 assert.equal(grid.querySelectorAll('a').length, 1);
 const link = grid.querySelectorAll('a')[0];
 assert.equal(link.href, external.href);
 assert.equal(link.target, '_blank');
 assert.equal(link.rel, 'noopener noreferrer');
 assert.match(link.attrs['aria-label'], /opens in a new tab/);
-assert.equal(new Set(grid.querySelectorAll('h3').map(h => h.id)).size, 4);
-assert.equal(grid.children[3].querySelectorAll('details').length, 0);
+assert.equal(new Set(grid.querySelectorAll('h3').map(h => h.id)).size, entries.length + 1);
+assert.equal(grid.children[entries.length].querySelectorAll('details').length, 0);
 render([], [external]);
 assert.equal(grid.children.length, 1, 'External-only section remains supported');
 console.log('PASS: 0/1/3/6/9 cards, draft exclusion, unique headings, no supplementary controls, native playback, no preload/autoplay, single playback, error recovery, caption tracks.');
