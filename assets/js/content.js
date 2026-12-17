@@ -220,6 +220,20 @@ const SITE = {
   // Set published: false for drafts. Publish only verified, playable recordings.
   projectVideos: [
     {
+      title: "Hydrogen twin-pontoon water bike",
+      category: "Hydrogen mobility",
+      duration: "2 min 14 s",
+      src: "assets/media/demos/h2-water-bike-v1.mp4",
+      mobileSrc: "assets/media/demos/h2-water-bike-v1-720p.mp4",
+      poster: "assets/media/demos/h2-water-bike-v1.jpg",
+      captions: "assets/media/demos/h2-water-bike-v1.vtt",
+      authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
+      chapters: [{time: 0, title: "Overview"}, {time: 9, title: "Buoy course"}, {time: 17, title: "Drivetrain"}, {time: 27, title: "Fuel cell and hydrogen"}, {time: 37, title: "Electric only"}, {time: 48, title: "Steering"}, {time: 58, title: "Controls and safety"}, {time: 67, title: "Rider equipment"}, {time: 75, title: "Course following"}, {time: 91, title: "Manual override"}, {time: 103, title: "Drive modes"}, {time: 116, title: "Sea state"}],
+      transcript: ["Overview of the water bike on its two inflatable pontoons.", "The training course: a start gate and seven numbered turning marks inside a ±10 m lane.", "Pedals drive a Gates carbon belt to a pulley held 18 cm above the waterline; a sealed drive tower and bevel gearbox turn a 14° inclined shaft and a folding propeller.", "The air-cooled PEM stack, louvred at both ends, follows the motor load; its exhaust warms four metal-hydride canisters.", "Electric only: the cranks stand still on a freewheel and the fuel cell alone supplies about 450 W at 2.7 m/s.", "The handlebar steers the stern rudder through crossed Bowden cables; a tiller-pilot ram steers in auto mode.", "Cut-off brake levers, bell, emergency stop and a coiled kill cord from the console to a chest D-ring on the buoyancy aid.", "Helmet with Y-straps and chin buckle, 50 N buoyancy aid, gloves and drained water shoes.", "Line-of-sight guidance keeps the craft on the route around the marks; parts are shown accelerated.", "Turning the bar overrides the autopilot; three seconds after release it rejoins the route.", "Auto cruise, assist, pedal-only and electric-only modes compared.", "In 0.4 m waves the pontoons follow the surface in heave, pitch and roll."],
+      description: "A water bike on two drop-stitch inflatable pontoons, driven by pedals, by a 750 W mid-drive motor or both. A 500 W-class air-cooled PEM fuel cell fed by four metal-hydride canisters (about 90 g H2) follows the motor load, so the bike also runs with the rider not pedalling. The video shows the belt drive and drive tower, electric-only operation, rudder and tiller-pilot steering, safety controls, rider equipment, autonomous buoy-course following with manual override, drive modes and waves.",
+      recording: "Frame-by-frame recording of the three.js web simulator made on 17 December 2026: 1920 × 1080 at 30 frames per second of model time, so playback is smooth. The model covers surge and powertrain dynamics, wave-following heave, pitch and roll and kinematic steering; the same parameters drive the Python, Simulink and Isaac Sim models. Accelerated sections are labelled on screen. Power and endurance figures are model results; this is a software demonstration, not a hardware or sea test."
+    },
+    {
       title: "Hydrogen leak inspection robot",
       category: "Isaac Sim digital twin",
       duration: "3 min 19 s",

@@ -24,7 +24,8 @@ window.ProjectVideos = (() => {
       video.playsInline = true;
       video.preload = 'none';
       video.poster = item.poster;
-      video.src = item.src;
+      const useMobile = !!item.mobileSrc && window.matchMedia('(max-width: 850px), (pointer: coarse)').matches;
+      video.src = useMobile ? item.mobileSrc : item.src;
       if (item.captions) {
         const track = document.createElement('track');
         track.kind = 'captions';

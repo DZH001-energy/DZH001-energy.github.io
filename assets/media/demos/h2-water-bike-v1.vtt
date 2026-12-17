@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.600
+Hydrogen twin-pontoon water bike. Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan, Fuel Cell Lab, Nanyang Technological University.
+
+00:00:04.800 --> 00:00:08.800
+A water bike on two inflatable pontoons, driven by pedals, by a fuel-cell-powered mid-drive motor, or both. Hydrogen is stored in metal-hydride canisters.
+
+00:00:09.300 --> 00:00:16.800
+Training course: start gate and seven numbered turning marks, left to port. The route runs 8 m outside each mark inside a ±10 m lane; the open shoreline lies 140 m beyond the outer edge of the lane.
+
+00:00:17.300 --> 00:00:26.800
+Pedals drive a Gates carbon belt (3.2 : 1) to a pulley held 18 cm above the waterline; a sealed drive tower (1 : 1 bevel, vertical shaft) takes the drive down to the bevel gearbox (3.25 : 1); a 316 stainless shaft inclined 14° turns the folding propeller. Overall ratio 10.4 : 1, 79 rpm cadence at 3.0 m/s.
+
+00:00:27.300 --> 00:00:36.800
+The stack follows the motor load from the start (≈430 W net at 3.0 m/s cruise); the battery covers only transients. Exhaust air is ducted over four HS250 metal-hydride canisters (≈90 g H₂) to supply the heat of desorption.
+
+00:00:37.300 --> 00:00:47.800
+Electric only: the rider stops pedalling. A freewheel lets the cranks stand still while the mid-drive motor turns the belt and propeller. At 2.7 m/s the fuel cell alone supplies ≈450 W net, battery ≈0 W. Endurance ≈3.6 h / 35 km (model).
+
+00:00:48.300 --> 00:00:57.800
+The handlebar turns the rudder through two Bowden cables crossed at the stern (bar angle = 1.4 × rudder angle). In auto mode a tiller-pilot ram moves the tiller; AUTO/STBY on the bar returns full manual control.
+
+00:00:58.300 --> 00:01:06.800
+Cut-off brake levers stop the motor; the bell, emergency stop and AUTO/STBY key sit at the bar. A coiled kill cord runs from the console switch to a chest D-ring on the buoyancy aid; pulling the key cuts motor power.
+
+00:01:07.300 --> 00:01:14.800
+The rider wears a 50 N buoyancy aid (ISO 12402-5) with side adjusters, reflective tape and whistle, a water-sports helmet with Y-straps and a chin buckle, and polarised glasses.
+
+00:01:15.300 --> 00:01:30.800
+Line-of-sight guidance: desired heading = leg bearing − atan(cross-track error / 12 m). The next leg starts 10 m before each waypoint. Over two laps the web model stays within 2.3 m of the route.
+
+00:01:31.300 --> 00:01:42.800
+Turning the bar overrides the autopilot. 3 s after release, the autopilot rejoins the nearest leg of the route and the bar returns to centre. A warning shows when the craft leaves the lane.
+
+00:01:43.300 --> 00:01:55.800
+Electric only at 3.0 m/s: fuel cell at its 480 W limit, battery adds ≈95 W. Auto cruise: 120 W rider + ≈390 W motor; fuel cell ≈430 W in steady state (above that while it recharges the battery). Assist adds 1.5 × rider power. Pedal only: 150 W gives 2.1 m/s (model steady state).
+
+00:01:56.300 --> 00:02:04.800
+In 0.4 m waves the pontoons follow the surface in heave, pitch and roll; the 1.0 m pontoon spacing keeps roll small. Model: wave-following kinematics, not a full seakeeping solution.
+
+00:02:05.500 --> 00:02:13.500
+Fuel Cell Lab, Nanyang Technological University. Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan.
