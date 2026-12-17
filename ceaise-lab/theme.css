@@ -40,3 +40,15 @@ html{scroll-padding-top:134px}.header-inner{min-height:112px;gap:30px}.brand{gap
 @media(max-width:370px){.brand-lab{display:none}.brand{font-size:1.125rem}}
 
 
+
+/* external research-link card in the video grid */
+.link-visual{aspect-ratio:16/9;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:clamp(1.25rem,3vw,2.5rem);background:#070d1f;color:#edf5fc;border:1px solid #ffffff45;border-bottom:3px solid #53d6c6}
+.link-eyebrow{color:#a9c5d7;font-size:.65rem;font-weight:700;letter-spacing:.16em}
+.link-wordmark{display:block;margin:.5rem 0;font-size:clamp(1.8rem,3.5vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:#fff}
+.link-strapline{color:#d5e3ee;font-size:.9rem;margin:0 0 1.25rem}
+.link-topics{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:0;padding:0;list-style:none;color:#9ee4d9;font-size:.7rem}
+.link-topics li{border-top:1px solid #416275;padding-top:.5rem}
+.link-external{font-weight:400;letter-spacing:0;text-transform:none;opacity:.75;margin-left:.6em}
+.link-cta{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:#fff;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+.link-cta:hover{opacity:.8}
+.link-cta:focus-visible{outline:3px solid #53d6c6;outline-offset:4px;border-radius:2px}
