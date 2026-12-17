@@ -1,19 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:01:30.000
-The battery-powered child takes off and flies the survey route; playback is accelerated.
+00:00:00.000 --> 00:00:13.967
+The battery-powered child (50 kg) takes off from its ground stand; the hydrogen fuel-cell mother (600 kg) waits with rotors stopped.
 
-00:01:30.000 --> 00:02:00.000
-The hydrogen fuel-cell mother closes the separation to a rendezvous on the child's path.
+00:00:13.967 --> 00:00:21.600
+The child flies to the survey area. Playback is accelerated; the model clock and speed are shown at the top.
 
-00:02:00.000 --> 00:02:20.000
-Vision-guided approach, alignment and descent end in electro-permanent-magnet capture.
+00:00:21.600 --> 00:00:37.033
+Survey legs at 60x. At 75 s the child has requested a charge and the two vehicles have agreed on a rendezvous on its path.
 
-00:02:20.000 --> 00:08:15.000
-Docked, the mother carries and charges the child while wind and turbulence are raised.
+00:00:37.033 --> 00:00:45.167
+The mother, already airborne, closes on the rendezvous point ahead of the child.
 
-00:08:15.000 --> 00:08:30.000
-The child is released, separates and resumes its survey; the mother returns to land.
+00:00:45.167 --> 00:01:19.033
+Real time: vision-guided approach, alignment and descent; the docking puck seats in the cone and the electro-permanent magnet latches.
 
-00:08:30.000 --> 00:08:40.000
-The energy audit and strategy comparison are shown at the end of the run.
+00:01:19.033 --> 00:01:37.533
+Docked: the mother carries the child along the survey line and charges it from the fuel cell (20x). The page scrolls to the telemetry and powertrain traces.
+
+00:01:37.533 --> 00:02:07.533
+Real time: charging ends, the magnet releases, and the child lifts off the deck and separates.
+
+00:02:07.533 --> 00:02:15.133
+The child finishes the survey on its own (60x) while the mother flies back.
+
+00:02:15.133 --> 00:02:33.933
+Return to base and landing; the simulation stops when both vehicles are on the ground.
+
+00:02:33.933 --> 00:02:44.933
+Plan view and energy audit of the run: hydrogen used, energy delivered to the child, and the comparison with ground charging.
