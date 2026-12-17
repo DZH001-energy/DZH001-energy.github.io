@@ -262,13 +262,13 @@ const SITE = {
       title: "Robotic fuel-cell experimentation",
       category: "Autonomous PEMFC lab",
       duration: "49 seconds",
-      src: "assets/media/demos/pemfc-autonomous-lab-professional-v9.mp4",
-      poster: "assets/media/demos/pemfc-autonomous-lab-professional-v9.jpg",
-      captions: "assets/media/demos/pemfc-autonomous-lab-professional-v9.vtt",
+      src: "assets/media/demos/pemfc-autonomous-lab-professional-v10.mp4",
+      poster: "assets/media/demos/pemfc-autonomous-lab-professional-v10.jpg",
+      captions: "assets/media/demos/pemfc-autonomous-lab-professional-v10.vtt",
       authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
       chapters: [{time: 0, title: "Overview"}, {time: 2, title: "Open hydrogen valve"}, {time: 8, title: "Rail transfer"}, {time: 12, title: "Grasp load knob"}, {time: 18, title: "Load steps"}, {time: 29, title: "Release and return"}, {time: 38, title: "Close hydrogen valve"}],
       transcript: ["Robot opens the manual hydrogen valve", "Linear rail carries the arm to the load station", "Wrist camera locates the load knob; the gripper closes on it", "Stack holds 2 A; the wrist camera reads the instrument display", "Stack holds 4 A; the wrist camera reads the instrument display", "Stack holds 6 A; the wrist camera reads the instrument display", "Load switched off before the gripper releases the knob", "Linear rail returns the arm to the hydrogen station", "Robot turns the hand valve back to close the hydrogen supply"],
-      description: "An ABB IRB 1200 arm on a linear rail runs a complete experiment on an air-cooled PEM fuel-cell bench. The arm opens the hydrogen hand valve, travels to the electronic load, steps the current through 2, 4 and 6 A and closes the valve again, while a Simulink stack model returns current, voltage and hydrogen flow.",
+      description: "An ABB IRB 1200 arm on a linear rail runs a complete experiment on an air-cooled PEM fuel-cell bench. The arm opens the hydrogen hand valve, travels to the electronic load, steps the current through 2, 4 and 6 A and closes the valve again, while a Simulink stack model returns current, voltage and hydrogen flow. Inset views show the bench monitor and the stack cooling fans.",
       recording: "One continuous Unity–Simulink co-simulation run of 118 s model time, rendered frame by frame and shown at 3× (6× during rail transfers)."
     },
     {

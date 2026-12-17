@@ -25,7 +25,7 @@ assert.deepEqual(Array.from(site.projectVideos, v => path.basename(v.src)), [
   'h2-leak-inspection-robot-v3.mp4',
   'mother-child-aerial-charging-v1.mp4',
   'hydrogrid-aem-professional-v7.mp4',
-  'pemfc-autonomous-lab-professional-v9.mp4',
+  'pemfc-autonomous-lab-professional-v10.mp4',
   'hybrid-uav-cinematic-v8.mp4'
 ]);
 for (const video of site.projectVideos) {
