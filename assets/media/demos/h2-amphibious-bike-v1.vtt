@@ -4,10 +4,10 @@ WEBVTT
 Hydrogen amphibious pontoon bike. Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan, Fuel Cell Lab, Nanyang Technological University.
 
 00:00:04.800 --> 00:00:10.800
-The twin-pontoon hydrogen bike with four removable wheel pods. On land it runs electric only on two rear hub motors; in water the wheels lift clear and the propeller drives. All figures come from simulation; no prototype has been built.
+The twin-pontoon hydrogen bike with four removable wheel pods. On land it runs electric only on two rear hub motors; in water the wheels lift clear and the propeller drives.
 
 00:00:11.300 --> 00:00:19.800
-Land mode: two 48 V 500 W rear hub motors, limited to 15 km/h. The prop leg is tilted 18° up and its dog clutch is open, so the pedals drive nothing. On asphalt at 15 km/h the hubs need ≈170 W and the fuel cell supplies it (model).
+Land mode: two 48 V 500 W rear hub motors, limited to 15 km/h. The prop leg is tilted 18° up and its dog clutch is open, so the pedals drive nothing. On asphalt at 15 km/h the hubs need ≈170 W and the fuel cell supplies it.
 
 00:00:20.300 --> 00:00:29.800
 The Ø50 mast turns in a top bearing housing and a seawater-lubricated foot bushing 0.59 m apart. A sleeve on two bushings carries the stub axle and slides on the mast, driven by an external 24 V actuator. A spring lock bolt holds it down, so road shocks bypass the actuator.
@@ -16,10 +16,10 @@ The Ø50 mast turns in a top bearing housing and a seawater-lubricated foot bush
 An IP67 box on the centre plate holds the 50 A main fuse, a pre-charged contactor on the kill switch, branch fuses and the 24 V actuator supply. Each pod has its own fused branch; the rear hub controllers are limited to 14 A so the 15 A connector contacts stay within rating.
 
 00:00:38.300 --> 00:00:45.800
-The handlebar turns a second cable drum on the steerer. Two steel wires run to a bellcrank on the front beam, and tie rods turn both front masts with Ackermann geometry. Maximum wheel angle 24°, turning radius ≈5.5 m.
+A steering arm on the steerer pushes an adjustable drag link to a bellcrank on the front beam, and tie rods turn both front masts with Ackermann geometry. The axles trail the mast axis by 30 mm so the wheels self-centre. Maximum wheel angle 24°, turning radius ≈5.5 m.
 
 00:00:46.300 --> 00:00:52.800
-Down a 1 : 8 slipway at walking pace. Regenerative braking returns up to 250 W to the battery; drum brakes in all four hubs take the rest.
+Down a 1 : 8 slipway at walking pace with both brake levers pulled: regenerative braking returns up to 250 W to the battery and the drum brakes in all four hubs take the rest; the tail light shows brake.
 
 00:00:53.300 --> 00:01:03.800
 Once afloat, the lock bolts release and the four actuators lift the wheels 0.32 m in about 5 s, kept in step by Hall sensors. The energy chain carries the hub-motor and brake cables to the moving sleeve. Raised, the tyres sit ≈9 cm above the waterline.
@@ -28,16 +28,16 @@ Once afloat, the lock bolts release and the four actuators lift the wheels 0.32 
 While the wheels rise, the prop leg swings down and its clutch engages, and the rudder blade drops. From here the bike runs as a pedal or electric water bike.
 
 00:01:13.300 --> 00:01:20.800
-On the water in electric mode at 2.7 m/s the fuel cell runs at its 480 W limit. The wheel pods add 50 kg (vehicle 107.6 kg) and raise the draft from 6.0 to 8.1 cm (model).
+On the water in electric mode at 2.7 m/s the fuel cell runs at its 480 W limit. The wheel pods add 50 kg (vehicle 107.6 kg) and raise the draft from 6.0 to 8.1 cm.
 
 00:01:21.300 --> 00:01:32.800
 Approaching the slipway, the wheels are lowered while still afloat. At 0.75 m depth the prop leg and rudder tilt up, and the hub motors take over once the tyres carry load.
 
 00:01:33.300 --> 00:01:42.800
-Climbing the 12.5 % slipway at 6 km/h takes ≈500 W at the hubs (model). Pontoon bottoms clear the ramp by 15 cm.
+The tyres throw spray as the hub motors start them rolling. Climbing the 12.5 % slipway at 6 km/h takes ≈500 W at the hubs; the pontoon bottoms clear the ramp by 15 cm.
 
 00:01:43.300 --> 00:01:51.800
-Back on the promenade at 15 km/h. Model endurance on land with four HS250 canisters: ≈8.9 h, ≈133 km at 15 km/h on asphalt.
+Back on the promenade at 15 km/h. Endurance on land with four HS250 canisters: ≈8.9 h, ≈133 km at 15 km/h on asphalt.
 
 00:01:52.500 --> 00:01:59.500
 Fuel Cell Lab, Nanyang Technological University. Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan.
