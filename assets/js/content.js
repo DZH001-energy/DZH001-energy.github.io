@@ -307,6 +307,15 @@ const SITE = {
       description: "AIone Lab brings together projects in intelligent automation, hardware–AI integration and applied AI education. Dr. Zhihua Deng contributes as an AI Engineer, with interests in energy management, robotics and embedded AI.",
       href: "https://aionelab.com/about/#our-team",
       linkLabel: "View Dr. Deng’s team profile"
+    },
+    {
+      title: "CEAISE Lab",
+      category: "Clean energy & AI systems",
+      strapline: "Clean energy and AI systems engineering.",
+      topics: ["Hydrogen systems", "Fuel-cell power", "Hybrid propulsion", "Robotic experimentation"],
+      description: "CEAISE Lab presents the Fuel Cell Lab’s simulation work at NTU by Dr. Zhihua Deng, Dr. Bin Miao and Prof. Siew Hwa Chan: a hydrogen water bike, a hydrogen leak inspection robot, mother–child UAV in-flight charging, renewable hydrogen production, robotic fuel-cell testing and ammonia–SOFC integration, with a video for each.",
+      href: "https://dzh001-energy.github.io/ceaise-lab/#videos",
+      linkLabel: "View the simulation videos"
     }
   ],
   media: [
