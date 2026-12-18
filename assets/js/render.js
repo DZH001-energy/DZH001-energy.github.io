@@ -102,8 +102,8 @@
   /* ---------------------------------------------------------------- about */
   function about() {
     $("#aboutBody").innerHTML = (SITE.about.paragraphs || []).map(t => `<p>${rich(t)}</p>`).join("");
-    const profile = SITE.about.externalProfile;
-    if (profile && /^https:\/\/[^\s]+$/i.test(profile.href)) {
+    const profiles = SITE.about.externalProfiles || [SITE.about.externalProfile];
+    profiles.filter(profile => profile && /^https:\/\/[^\s]+$/i.test(profile.href)).forEach(profile => {
       const note = el('div', 'about-profile-link');
       const a = document.createElement('a');
       a.href = profile.href;
@@ -115,7 +115,7 @@
       role.textContent = profile.role;
       note.append(a, role);
       $("#aboutBody").append(note);
-    }
+    });
     $("#aboutAreas").innerHTML = (SITE.about.areas || []).map(a => `<li class="tag">${rich(a)}</li>`).join("");
     $("#aboutFacts").innerHTML =
       `<h3>At a glance</h3><ul class="fact-list">` +

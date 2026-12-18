@@ -108,6 +108,19 @@ const SITE = {
       role: "AI Engineer · Energy systems, robotics and embedded AI",
       href: "https://aionelab.com/about/#our-team"
     },
+    // Additional profile links, shown as separate callouts below the first one.
+    externalProfiles: [
+      {
+        label: "Dr. Zhihua Deng at AIone Lab",
+        role: "AI Engineer · Energy systems, robotics and embedded AI",
+        href: "https://aionelab.com/about/#our-team"
+      },
+      {
+        label: "Dr. Zhihua Deng at CEAISE Lab",
+        role: "Clean energy and AI systems engineering · Simulation videos",
+        href: "https://dzh001-energy.github.io/ceaise-lab/#videos"
+      }
+    ],
     paragraphs: [
       "Dr. Deng is a <strong>Senior Research Engineer I</strong> at the <strong>Energy Research Institute at NTU "
       + "(ERI@N)</strong>, Nanyang Technological University, Singapore. His research focuses on "
@@ -220,6 +233,19 @@ const SITE = {
   // Set published: false for drafts. Publish only verified, playable recordings.
   projectVideos: [
     {
+      title: "Robotic aero-engine blade grinding cell",
+      category: "Isaac Sim robotic finishing",
+      duration: "1 min 15 s",
+      src: "assets/media/demos/blade-grinding-cell-v1.mp4",
+      mobileSrc: "assets/media/demos/blade-grinding-cell-v1-720p.mp4",
+      poster: "assets/media/demos/blade-grinding-cell-v1.jpg",
+      captions: "assets/media/demos/blade-grinding-cell-v1.vtt",
+      authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
+      chapters: [{time: 0, title: "Overview"}, {time: 3, title: "Grinding cell"}, {time: 13, title: "Calibration scan"}, {time: 20, title: "Tool change"}, {time: 29, title: "Substrate grinding"}, {time: 38, title: "Root fillet"}, {time: 46, title: "Coating polishing"}, {time: 55, title: "Re-measurement"}, {time: 61, title: "Deviation map"}],
+      transcript: ["Grinding cell: ABB IRB 1200-5/0.9, three blade stations, hanger tool rack, guarded cell.", "Calibration scan: a Gocator 2140 line laser on tool G1 registers each blade (scan at 0.5× speed, approach at 2×).", "Automatic tool change: the scanner is parked and a grinding head is picked from the hanger rack.", "Substrate grinding: T1 contact wheel, 12 N set force, active contact flange, coolant.", "Root-fillet finishing: T3 narrow belt head with an R8 mm crowned wheel.", "Ceramic-coating polishing (separate process scenario): T2 P240 chordwise, then T4 P600 spanwise cross-hatch passes.", "Re-measurement: Gocator re-scan of all three blades after grinding.", "Deviation map (model truth): grey = on target; red = stock left at the edges, root and tip."],
+      description: "An ABB IRB 1200-5/0.9 cell modelled in NVIDIA Isaac Sim that grinds three Ti-6Al-4V blades (120 mm span) on fixed stations. The robot changes tools from a hanger rack: a Gocator 2140 line-laser scanner, a force-controlled contact-wheel head and a narrow belt head for root fillets. In the full 1300 s simulated sequence the PhysX run shows no overlaps, a force-control RMS error of 0.66 N and a TCP tracking P99 of 0.211 mm; the simulated re-measurement puts 90.8–91.6 % of points within ±50 µm. Leading and trailing edges are only about 45 % covered in this version. The video shows the calibration scan, automatic tool change, substrate grinding with coolant, root-fillet finishing, a ceramic-coating polishing scenario, re-measurement and the deviation map."
+    },
+    {
       title: "Hydrogen amphibious pontoon bike",
       category: "Hydrogen mobility",
       duration: "2 min 0 s",
@@ -305,26 +331,7 @@ const SITE = {
     }
   ],
   // External research pages are separate from recordings: no placeholder video.
-  researchLinks: [
-    {
-      title: "AIone Lab",
-      category: "Applied AI & robotics",
-      strapline: "Intelligent systems, from software to hardware.",
-      topics: ["Intelligent automation", "Hardware–AI integration", "Applied AI education"],
-      description: "AIone Lab brings together projects in intelligent automation, hardware–AI integration and applied AI education. Dr. Zhihua Deng contributes as an AI Engineer, with interests in energy management, robotics and embedded AI.",
-      href: "https://aionelab.com/about/#our-team",
-      linkLabel: "View Dr. Deng’s team profile"
-    },
-    {
-      title: "CEAISE Lab",
-      category: "Clean energy & AI systems",
-      strapline: "Clean energy and AI systems engineering.",
-      topics: ["Hydrogen systems", "Fuel-cell power", "Hybrid propulsion", "Robotic experimentation"],
-      description: "CEAISE Lab presents the Fuel Cell Lab’s simulation work at NTU by Dr. Zhihua Deng, Dr. Bin Miao and Prof. Siew Hwa Chan: a hydrogen water bike, a hydrogen leak inspection robot, mother–child UAV in-flight charging, renewable hydrogen production, robotic fuel-cell testing and ammonia–SOFC integration, with a video for each.",
-      href: "https://dzh001-energy.github.io/ceaise-lab/#videos",
-      linkLabel: "View the simulation videos"
-    }
-  ],
+  researchLinks: [],
   media: [
     /* 当前为空：Figures & Media 板块会自动隐藏。
        往这里添加你自己的图片 / 视频即可自动显示（见 README 二之二节）。
