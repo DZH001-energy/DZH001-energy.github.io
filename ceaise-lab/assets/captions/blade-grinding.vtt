@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500
+Robotic grinding of aero-engine blades: Isaac Sim simulation of an ABB IRB 1200 grinding cell.
+
+00:00:03.500 --> 00:00:13.000
+Grinding cell: ABB IRB 1200-5/0.9, three blade stations, hanger tool rack, guarded cell.
+
+00:00:13.000 --> 00:00:20.500
+Calibration scan: a Gocator 2140 line laser on tool G1 registers each blade (scan at 0.5× speed, approach at 2×).
+
+00:00:20.500 --> 00:00:29.000
+Automatic tool change: the scanner is parked and a grinding head is picked from the hanger rack.
+
+00:00:29.000 --> 00:00:38.500
+Substrate grinding: T1 contact wheel, 12 N set force, active contact flange, coolant.
+
+00:00:38.500 --> 00:00:46.000
+Root-fillet finishing: T3 narrow belt head with an R8 mm crowned wheel.
+
+00:00:46.000 --> 00:00:55.500
+Ceramic-coating polishing (separate process scenario): T2 P240 chordwise, then T4 P600 spanwise cross-hatch passes.
+
+00:00:55.500 --> 00:01:01.000
+Re-measurement: Gocator re-scan of all three blades after grinding.
+
+00:01:01.000 --> 00:01:09.500
+Deviation map (model truth): grey = on target; red = stock left at the edges, root and tip.
+
+00:01:09.500 --> 00:01:14.500
+Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan — CEAISE Lab.
