@@ -1,41 +1,60 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:08.000
-01  NITROGEN PURGE
-Nitrogen flows through the fuel preheater, cracker and anode before fuel admission.
+00:00:00.000 --> 00:00:05.000
+AMMONIA CRACKING + SOFC POWER SYSTEM
+A heat-integrated 5 kW design, modelled in Simulink and Modelica and replayed in 3D.
 
 2
-00:00:08.000 --> 00:00:20.000
-02  CONTROLLED COLD START
-External electric heating raises the thermal inventories. Physical time is accelerated.
+00:00:05.000 --> 00:00:14.000
+01  LABORATORY
+A 5 kW ammonia-to-power test bay: gas cabinet, fuel panel, hot box, power electronics and load bank, with forced extraction and two escape routes.
 
 3
-00:00:20.000 --> 00:00:30.000
-03  AMMONIA CRACKING / CURRENT RAMP
-Current is admitted after the model temperature and conversion checks.
+00:00:14.000 --> 00:00:24.000
+02  AMMONIA SUPPLY
+Double block-and-bleed fuel train. A mass-flow controller meters 37 NL/min of ammonia; nitrogen and forming gas stand by for purge and anode protection.
 
 4
-00:00:30.000 --> 00:00:40.000
-04  HEAT-INTEGRATED GENERATION
-Separate anode and cathode exhaust streams supply the tail-gas oxidizer and heat cascade.
+00:00:24.000 --> 00:00:34.000
+03  HOT BOX
+Cracker, two SOFC stacks, catalytic burner, recuperator and start-up heater share one insulated enclosure. Exhaust leaves at about 140 °C.
 
 5
-00:00:40.000 --> 00:00:50.000
-05  ISLANDED LOAD TRANSITIONS
-Battery power buffers the load increase and reduction while SOFC current ramps.
+00:00:34.000 --> 00:00:46.000
+04  COLD START
+From 25 °C to 720 °C in 7.3 hours, below 3 K/min. Forming gas protects the anode until ammonia light-off. Physical time is accelerated.
 
 6
-00:00:50.000 --> 00:01:00.000
-06  METERED SOC RESTORATION
-SOC returns to 0.65 through the battery power port. External electricity remains counted.
+00:00:46.000 --> 00:00:57.000
+05  CRACKER R-101
+Burner exhaust at 800 °C passes over 19 catalyst-filled Inconel tubes. Conversion reaches 99.95 % at 690 °C, the equilibrium limit.
 
 7
-00:01:00.000 --> 00:01:10.000
-07  FUEL / CURRENT SHUTDOWN
-Fuel and current decrease; recovery is bypassed and nitrogen purge resumes.
+00:00:57.000 --> 00:01:07.000
+06  SOFC STACKS SK-301
+Two 119-cell stacks deliver 5.7 kW DC at 27 A, 0.89 V per cell and 80 % fuel utilisation.
 
 8
-00:01:10.000 --> 00:01:30.000
-08  CONTROLLED COOLDOWN
-Cathode air assists cooling; nitrogen purge continues. Below 80 C is a model endpoint.
+00:01:07.000 --> 00:01:22.000
+07  DIGITAL TWIN
+Searchable tags, live parameters and trends, in English or Chinese. Curves, 3D scene and Simulink exchange data every PLC scan.
+
+9
+00:01:22.000 --> 00:01:32.000
+08  POWER TRAIN
+PLC and drives, two DC/DC converters and a 48 V LFP battery. The battery covers load steps while the stacks ramp at 0.5 A/min.
+
+10
+00:01:32.000 --> 00:01:44.000
+09  SAFETY
+Ammonia leak: at 50 ppm both shut-off valves close, the bleed opens, the stacks are unloaded and extraction switches to emergency rate.
+
+11
+00:01:44.000 --> 00:01:52.000
+10  VERIFICATION
+One model, three implementations, one independent review.
+
+12
+00:01:52.000 --> 00:01:57.000
+Fuel Cell Lab, Nanyang Technological University
