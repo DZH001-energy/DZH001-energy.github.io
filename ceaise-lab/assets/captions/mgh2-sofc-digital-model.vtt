@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:06.900
+MgH₂ hydrogen storage and SOFC laboratory: a Simulink-linked 3D digital twin. Dr. Zhihua Deng, Yunshu Duan, Dr. Ovi Lian Ding, Prof. Siew Hwa Chan. Fuel Cell Lab, Nanyang Technological University.
+
+00:00:07.200 --> 00:00:15.900
+Two solid-state storage tanks feed a 10 kW class SOFC. Hot thermal oil carries exhaust heat back to the tanks to release hydrogen.
+
+00:00:16.200 --> 00:00:23.900
+Emergency exits serve the storage area and the control room. A locked, caged stair leads to the guarded roof, where the hydrogen vents discharge.
+
+00:00:24.200 --> 00:00:28.900
+Hydrogen and nitrogen bundles stand behind an explosion-resistant wall. Lines and cables pass through sealed penetrations.
+
+00:00:29.200 --> 00:00:34.500
+Each tank holds about 7.9 kg of reversible hydrogen. Fifteen oil tubes heat the bed; section colours show bed temperature.
+
+00:00:34.800 --> 00:00:39.900
+Heating from ambient to about 330 °C takes about eight hours. Hydrogen release absorbs 74.5 kJ/mol, so the bed cools around the reaction front.
+
+00:00:40.200 --> 00:00:46.900
+Released hydrogen is cooled from above 300 °C to below 60 °C, filtered and regulated to 0.18 MPa(a) in a 100 L buffer vessel.
+
+00:00:47.200 --> 00:00:53.900
+A variable-speed magnetic-drive pump circulates VP-1 oil. A 15 kW electric heater covers what exhaust heat cannot; supply stays below 385 °C.
+
+00:00:54.200 --> 00:00:57.500
+Hot-box start-up at 100 °C per hour to 750 °C.
+
+00:00:57.800 --> 00:01:03.900
+Two 75-cell stacks deliver about 11 kW DC at 90 A. Under load, the front face, at the gas inlet, runs cooler than the outlet. Door shown open for illustration only.
+
+00:01:04.200 --> 00:01:09.900
+Exhaust near 580 °C passes the oil exchanger E-202, which returns 5.4 kW to the storage tanks, then preheats the cathode air.
+
+00:01:10.200 --> 00:01:19.900
+Opening the cabinets shows the safety and process PLCs, inverter modules and battery packs. Their meters display the simulated values.
+
+00:01:20.200 --> 00:01:27.900
+The Simulink model solves 23 states and a sequence controller. A separate Python implementation reproduces it to within 4 × 10⁻⁸ %.
+
+00:01:28.200 --> 00:01:36.900
+In steady generation, net output is 4.52 kW against a 4.06 kW rack load. The cold start draws about 203 kWh from the grid.
+
+00:01:37.200 --> 00:01:43.900
+Pick or type a tag to fly to the part and read its specification, limits and simulated value.
+
+00:01:44.200 --> 00:01:50.900
+Section views show the bed temperature and released gas inside a tank, then temperature, fuel composition and current density along a stack cell.
+
+00:01:51.200 --> 00:01:58.900
+Live link: a load change made on the web page reaches the running model and the trends respond. PC tests with Simulink measured 49 to 63 ms.
+
+00:01:59.200 --> 00:02:02.900
+The interface, equipment labels and screens switch between English and Chinese.
+
+00:02:03.200 --> 00:02:10.900
+A simulated hydrogen leak trips the emergency shutdown: both fuel valves close, the bleed valve opens, nitrogen purges the stack and the current falls to zero.
+
+00:02:11.200 --> 00:02:18.900
+Connections, sizing, pipe stress, relief valves and hazardous zones were calculated and checked. No rig measurements exist yet.
+
+00:02:19.200 --> 00:02:26.900
+Digital model now; calibration with rig measurements is the next step. Dr. Zhihua Deng, Yunshu Duan, Dr. Ovi Lian Ding, Prof. Siew Hwa Chan. Fuel Cell Lab, Nanyang Technological University.
