@@ -1,37 +1,64 @@
 WEBVTT
 
-00:00:00.300 --> 00:00:05.800
-PEM electrolyser: simulation-driven 3D digital model. Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan, CEAISE Lab.
+00:00:00.400 --> 00:00:05.982
+A simulation-driven 3D digital model of a PEM water electrolyser.
 
-00:00:06.300 --> 00:00:16.800
-Lab building: rooftop 5.5 kWp PV and a 3 kW wind turbine, electrolyser indoors. Hydrogen is vented 2.5 m above the roof through a flame arrester; oxygen has a separate vent 3.5 m away. A caged ladder and a 1.1 m guardrail give safe roof access.
+00:00:06.500 --> 00:00:11.307
+The laboratory has rooftop solar panels and a 3 kW wind turbine.
 
-00:00:17.300 --> 00:00:27.800
-Transparent walls: a 3 h fire wall and a partition separate three rooms. Non-Ex power equipment and water stay out of the electrolyser room, which is treated as Zone 2 (IEC 60079-10-1) with Ex-rated equipment. Hazardous-area spheres mark the vent outlets.
+00:00:11.307 --> 00:00:17.216
+Hydrogen is vented 2.5 m above the roof, and oxygen has a separate outlet.
 
-00:00:28.300 --> 00:00:38.800
-Power chain: the PV DC/DC (MPPT), wind AC/DC and grid AC/DC feed a 400 VDC bus. A DC-rated breaker QF1 supplies the stack DC/DC converter. Grid power tops up the bus only when wind and sun are short.
+00:00:17.400 --> 00:00:20.674
+A fire wall and a partition separate three rooms.
 
-00:00:39.300 --> 00:00:49.800
-Water loop: tank → pump → plate heat exchanger → stack, with an ion-exchange resin bypass for water quality. Pipes animate in the flow direction, and the stack and tank colours follow the simulated temperatures.
+00:00:20.674 --> 00:00:28.108
+The electrolyser room is treated as a Zone 2 hazardous area, so ordinary power equipment stays outside it.
 
-00:00:50.300 --> 00:01:00.800
-Hydrogen treatment: separator → Pd deoxidiser → condenser → twin adsorption dryers that alternate between adsorption and regeneration, then the analysers and the product buffer. Regeneration off-gas goes to the water seal.
+00:00:28.400 --> 00:00:34.067
+Solar, wind and grid converters feed a 400 V DC bus, which supplies the stack.
 
-00:01:01.300 --> 00:01:12.800
-Gas detection and alarm: six H₂ detectors, an O₂ detector and a UV/IR flame detector report to the gas detection controller. It starts emergency ventilation at 10 % LEL and trips the supply at 25 % LEL. Ex LED lighting gives about 360 lx.
+00:00:34.067 --> 00:00:38.704
+The grid tops up the bus only when wind and sun fall short.
 
-00:01:13.300 --> 00:01:25.800
-Operator view of a 24 h Modelica replay. KPIs and trend charts with named axes and units follow the timeline as PV, wind and grid shares change through the day.
+00:00:39.400 --> 00:00:44.321
+Water circulates from the tank through a pump and a heat exchanger to the stack.
 
-00:01:26.300 --> 00:01:35.800
-Selecting a part shows the matching commercial product, its specification, connected items and work orders. The interface switches between English and Chinese.
+00:00:44.321 --> 00:00:47.377
+An ion-exchange bypass keeps the water pure.
 
-00:01:36.300 --> 00:01:44.800
-Fault-day replay (chiller fault, H₂ crossover, resin exhaustion): the tank H₂ detector alarm appears in the alarm line, detector readings and cell colours update, and work orders are raised.
+00:00:50.400 --> 00:00:55.538
+Hydrogen passes a separator, a palladium deoxidiser and a condenser.
 
-00:01:45.300 --> 00:01:52.800
-Every rebuild of the layout runs automated checks. All counts are currently zero.
+00:00:55.538 --> 00:01:00.648
+Twin adsorption dryers then take turns drying and regenerating.
 
-00:01:53.300 --> 00:01:59.800
-From digital model to digital twin: today an offline Modelica replay; next, live plant data via OPC UA (digital shadow); then closed-loop feedback to control (digital twin).
+00:01:01.400 --> 00:01:05.896
+Hydrogen, oxygen and flame detectors watch the installation.
+
+00:01:05.896 --> 00:01:12.841
+Ventilation steps up at 10 % of the lower explosive limit, and the supply trips at 25 %.
+
+00:01:13.500 --> 00:01:17.109
+The operator view replays a simulated 24-hour day.
+
+00:01:17.109 --> 00:01:25.397
+Power, temperature, pressure and hydrogen flow follow the changing shares of solar, wind and grid electricity.
+
+00:01:26.400 --> 00:01:29.100
+Selecting a part shows its specification,
+
+00:01:29.100 --> 00:01:33.665
+its connections and any open work orders, in English or Chinese.
+
+00:01:36.400 --> 00:01:39.155
+A fault-day scenario adds a chiller fault,
+
+00:01:39.155 --> 00:01:44.228
+hydrogen crossover and resin exhaustion, and shows the resulting alarms.
+
+00:01:45.400 --> 00:01:51.918
+Automated checks run every time the layout is rebuilt. All violation counts are currently zero.
+
+00:01:53.300 --> 00:01:58.460
+Today the model replays simulated data. Live plant data is the next step.

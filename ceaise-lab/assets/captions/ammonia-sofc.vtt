@@ -1,65 +1,67 @@
 WEBVTT
 
-1
-00:00:00.000 --> 00:00:05.000
-AMMONIA CRACKING + SOFC POWER SYSTEM
-A heat-integrated 5 kW design, modelled in Simulink and Modelica and replayed in 3D.
+00:00:00.400 --> 00:00:03.876
+A 5 kW power system that runs on ammonia.
 
-2
-00:00:05.000 --> 00:00:14.000
-01  LABORATORY
-A simulated 5 kW ammonia-to-power test-bay design: gas cabinet, fuel panel, hot box, power electronics and load bank, with forced extraction and two escape routes.
+00:00:05.300 --> 00:00:09.021
+The simulated test bay holds a gas cabinet, a fuel panel,
 
-3
-00:00:14.000 --> 00:00:24.000
-02  AMMONIA SUPPLY
-Double block-and-bleed fuel train. A mass-flow controller meters 37 NL/min of ammonia; nitrogen and forming gas are ready for purge and anode protection.
+00:00:09.021 --> 00:00:13.157
+the hot box and power electronics, with two escape routes.
 
-4
-00:00:24.000 --> 00:00:34.000
-03  HOT BOX
-Cracker, two SOFC stacks, catalytic burner, recuperator and start-up heater share one insulated enclosure. Exhaust leaves at about 140 °C.
+00:00:14.300 --> 00:00:19.165
+The fuel line has two shut-off valves with a bleed between them.
 
-5
-00:00:34.000 --> 00:00:46.000
-04  COLD START
-From 25 °C to first power in 7.3 hours, below 3 K/min; the stacks are then at about 650 °C. Forming gas protects the anode until ammonia light-off. Physical time is accelerated.
+00:00:19.165 --> 00:00:23.391
+A mass-flow controller meters 37 NL/min of ammonia.
 
-6
-00:00:46.000 --> 00:00:57.000
-05  CRACKER R-101
-Burner exhaust at 800 °C passes over 19 catalyst-filled Inconel tubes. Conversion reaches 99.95 % at 690 °C, the equilibrium limit.
+00:00:24.300 --> 00:00:28.360
+One insulated hot box holds the cracker, two fuel-cell stacks,
 
-7
-00:00:57.000 --> 00:01:07.000
-06  SOFC STACKS SK-301
-Two 119-cell stacks deliver 5.7 kW DC at 27 A, 0.89 V per cell and 80 % fuel utilisation.
+00:00:28.360 --> 00:00:32.966
+the burner and the recuperator, so that heat is reused inside it.
 
-8
-00:01:07.000 --> 00:01:22.000
-07  SIMULINK MODEL
-Seven subsystems from scenario to live link; the hot-box subsystem couples cracker, stacks, burner, recuperator, preheater and air heater. Solver step 2 s, PLC scan 10 s.
+00:00:34.300 --> 00:00:38.411
+From cold, the system reaches first power in 7.3 hours.
 
-9
-00:01:22.000 --> 00:01:37.000
-08  DIGITAL TWIN
-Searchable tags, live parameters and trends, in English or Chinese. In live mode, Simulink updates the curves and the 3D scene every PLC scan; this view replays a stored run.
+00:00:38.411 --> 00:00:43.546
+Forming gas protects the anodes until the ammonia is introduced.
 
-10
-00:01:37.000 --> 00:01:47.000
-09  POWER TRAIN
-PLC and drives, two DC/DC converters and a 48 V LFP battery. The battery covers load steps while the stacks ramp at 0.5 A/min.
+00:00:46.300 --> 00:00:51.197
+In the cracker, burner exhaust heats 19 catalyst-filled tubes.
 
-11
-00:01:47.000 --> 00:01:59.000
-10  SAFETY
-Ammonia leak: at 25 ppm extraction switches to the emergency rate; at 50 ppm both shut-off valves close, the bleed opens, the stacks are unloaded and forming gas protects the anode.
+00:00:51.197 --> 00:00:56.918
+At 690 °C, almost all the ammonia splits into hydrogen and nitrogen.
 
-12
-00:01:59.000 --> 00:02:07.000
-11  VERIFICATION
-One model, three implementations in agreement, and a 40-item design review with its findings documented.
+00:00:57.300 --> 00:01:04.559
+The two stacks deliver 5.7 kW DC, and use 80 % of the hydrogen supplied.
 
-13
-00:02:07.000 --> 00:02:12.000
-Fuel Cell Lab, Nanyang Technological University
+00:01:07.300 --> 00:01:12.573
+The Simulink model has seven subsystems, from the operating scenario to the live link.
+
+00:01:12.573 --> 00:01:18.442
+The hot-box subsystem couples the cracker, the stacks, the burner and the heat exchangers.
+
+00:01:22.300 --> 00:01:27.254
+In the interactive model, searchable tags open live parameters and trends.
+
+00:01:27.254 --> 00:01:33.093
+In live mode, Simulink updates the curves and the 3D scene in every control cycle.
+
+00:01:37.300 --> 00:01:40.490
+Two converters and a 48 V battery feed the load.
+
+00:01:40.490 --> 00:01:44.894
+The battery covers sudden steps while the stacks ramp slowly.
+
+00:01:47.300 --> 00:01:52.611
+In a simulated ammonia leak, extraction switches to its emergency rate.
+
+00:01:52.611 --> 00:01:57.898
+At 50 ppm, both shut-off valves close and the stacks are unloaded.
+
+00:01:59.300 --> 00:02:05.260
+Three implementations of the model agree closely. A design review documents its findings.
+
+00:02:07.400 --> 00:02:09.650
+All results shown are simulated.

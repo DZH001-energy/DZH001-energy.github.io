@@ -1,25 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.200
-Ground support is confirmed before takeoff.
+00:00:00.300 --> 00:00:04.562
+A fuel-cell and battery hybrid drone stands ready for take-off.
 
-00:00:05.200 --> 00:00:18.800
-The coupled powertrain supplies propulsion power during takeoff.
+00:00:05.800 --> 00:00:09.183
+The coupled powertrain supplies the take-off power.
 
-00:00:18.800 --> 00:00:28.400
-The UAV accelerates forward while gaining altitude.
+00:00:09.183 --> 00:00:15.104
+Flight dynamics and powertrain run as one co-simulation, with synchronised displays.
 
-00:00:28.400 --> 00:00:31.067
-Cruise motion is coupled to fuel-cell and battery power sharing.
+00:00:19.200 --> 00:00:22.908
+The aircraft accelerates forward while it gains altitude.
 
-00:00:31.067 --> 00:00:56.333
-A lateral detour clears a known static obstacle.
+00:00:28.400 --> 00:00:31.940
+In cruise, the fuel cell carries almost the whole load.
 
-00:00:56.333 --> 00:01:10.000
-Forward speed decreases before the landing approach.
+00:00:33.500 --> 00:00:39.149
+A known obstacle lies on the direct path, so the route makes a lateral detour around it.
 
-00:01:10.000 --> 00:01:44.133
-Descent slows near the ground for a controlled touchdown.
+00:00:45.000 --> 00:00:50.896
+The charts follow power, bus voltage, battery charge and stack temperature in model time.
 
-00:01:44.133 --> 00:01:51.600
-Ground contact is followed by disarm and shaft-power decay.
+00:00:57.000 --> 00:00:59.950
+Forward speed drops before the landing approach.
+
+00:01:12.000 --> 00:01:15.639
+The descent slows near the ground for a controlled touchdown.
+
+00:01:44.500 --> 00:01:49.235
+After ground contact, the motors are disarmed and the shaft power decays.

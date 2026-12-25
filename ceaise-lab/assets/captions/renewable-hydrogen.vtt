@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:08.377
+This is a reference design of a 100 kW electrolysis system with an anion-exchange membrane, or AEM.
+
+00:00:08.377 --> 00:00:12.656
+A Simulink model drives the 3D scene in real time.
+
+00:00:13.300 --> 00:00:19.781
+The stack has 200 cells. Here it runs at 50 kW and close to 60 °C.
+
+00:00:27.000 --> 00:00:34.379
+A 750 V direct-current bus links the renewable sources, the battery and the electrolyser.
+
+00:00:37.300 --> 00:00:42.446
+Hydrogen and oxygen stay in separate circuits, each with its own storage tank.
+
+00:00:47.300 --> 00:00:52.727
+The connection inspector steps through the cables and names the model signal behind each one.
+
+00:01:01.400 --> 00:01:05.907
+The load request now rises to 100 kW, and the stack follows.
+
+00:01:13.000 --> 00:01:20.262
+Solar and wind inputs keep changing. A battery of about 300 kWh balances the difference.
+
+00:01:28.000 --> 00:01:32.741
+Trend charts record the electrical, thermal, flow and battery signals.
+
+00:01:41.500 --> 00:01:46.986
+The cooling duty rises with the load and holds the stack near 60 °C.
+
+00:01:49.500 --> 00:01:54.946
+The parameters come from the literature and have not yet been calibrated against a real plant.
+
+00:02:01.000 --> 00:02:03.856
+A controlled stop then shuts down the stack.

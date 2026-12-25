@@ -8,3 +8,17 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 /* Project descriptions: justified, with English hyphenation to avoid wide gaps. */
 .video-summary, #video-dialog-description { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+
+/* Video dialog: quality choice, loading status and fallback for browsers without showModal() */
+.video-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:12px 26px 0;font-size:.875rem}
+.video-tools p{margin:0}
+.video-quality{display:flex;align-items:center;gap:8px}
+.video-quality button{min-height:40px;min-width:56px;padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:4px}
+.video-quality button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dialog-fallback{position:fixed;inset:3dvh auto auto 50%;transform:translateX(-50%);z-index:1000}
+@media(max-width:550px){.video-tools{padding:12px 16px 0}}
+/* Phones: the annotation layer has no size until its picture loads; without this it defaults to 300px and widens the page,
+   which pushed the video dialog and its close button off screen. The player keeps its height while a video is loading. */
+.module-annotations{left:0;top:0;width:0;height:0}
+.video-dialog video{aspect-ratio:16/9}
+html,body{overflow-x:clip}

@@ -1,22 +1,46 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:42.000
-The mobile manipulator leaves its charging pad and starts a patrol loop around the electrolyser.
+00:00:00.800 --> 00:00:04.570
+This simulated robot inspects a hydrogen room for leaks.
 
-00:00:42.000 --> 00:01:26.000
-Hydrogen is detected; the robot samples each reachable flange with the gripper-mounted sensor. From 0:50 to 1:20 the search is shown at 4× speed.
+00:00:04.570 --> 00:00:10.237
+It leaves its charging pad and starts a patrol around an alkaline electrolyser.
 
-00:01:26.000 --> 00:01:45.000
-The leak is confirmed at flange F-H2-03, the local alarm is raised and the gripper pushes ball valve V-H2-01 closed.
+00:00:14.500 --> 00:00:18.193
+A hydrogen sensor on the gripper samples the air along the way,
 
-00:01:45.000 --> 00:02:05.000
-The robot re-samples the flange and confirms that the leak is isolated.
+00:00:18.193 --> 00:00:21.942
+while fixed detectors at the ceiling watch the whole room.
 
-00:02:05.000 --> 00:02:50.000
-The robot drives back along the aisle to the charging corner.
+00:00:31.000 --> 00:00:35.015
+The red sphere marks the simulated leak, close to a pipe flange.
 
-00:02:50.000 --> 00:03:10.000
-The robot reverses onto the wireless charging pad and charging starts.
+00:00:42.600 --> 00:00:46.977
+The sensor reading rises, and the robot starts to search for the source.
 
-00:03:10.000 --> 00:03:19.000
-Closing views: the whole room and the Fuel Cell Lab plaque on the north wall.
+00:00:51.500 --> 00:00:54.557
+The search is shown at four times normal speed.
+
+00:00:54.557 --> 00:00:59.655
+The robot moves from flange to flange and compares the hydrogen readings.
+
+00:01:26.200 --> 00:01:32.072
+The leak is confirmed at flange F-H2-03, and the local alarm is raised.
+
+00:01:35.500 --> 00:01:40.047
+The gripper pushes the lever of the ball valve closed, which isolates the leak.
+
+00:01:47.000 --> 00:01:49.839
+The robot then samples the flange again.
+
+00:01:49.839 --> 00:01:55.582
+The reading falls to about 30 ppm, which confirms that the leak is isolated.
+
+00:02:07.000 --> 00:02:12.094
+With the valve closed, the robot drives back along the aisle to its charging corner.
+
+00:02:50.600 --> 00:02:54.969
+It reverses onto the wireless charging pad, and charging begins.
+
+00:03:10.400 --> 00:03:14.520
+The robot, the gas spread and the ventilation are all simulated.

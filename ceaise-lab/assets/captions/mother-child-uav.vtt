@@ -1,37 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.967
-The battery-powered child (50 kg) spins up on its ground stand, climbs vertically and only then leans into its route; the hydrogen fuel-cell mother (600 kg) waits with rotors stopped.
+00:00:00.600 --> 00:00:05.801
+The child, a 50 kg battery-powered aircraft, takes off for a survey.
 
-00:00:13.967 --> 00:00:21.600
-The child flies to the survey area. Playback is accelerated; the model clock and speed are shown at the top.
+00:00:05.801 --> 00:00:11.505
+The mother, a 600 kg hydrogen fuel-cell aircraft, waits on the ground.
 
-00:00:21.600 --> 00:00:35.500
-Survey legs at 60x. At 75 s the child has requested a charge and the two vehicles have agreed on a rendezvous on its path.
+00:00:14.400 --> 00:00:19.651
+The child flies to the survey area. Playback speed is shown at the top of the screen.
 
-00:00:35.500 --> 00:00:44.233
-The mother spools up over 20 s, lifts off level from its skids and climbs before turning towards the rendezvous (4x).
+00:00:22.000 --> 00:00:25.410
+It follows the survey lines at sixty times real time.
 
-00:00:44.233 --> 00:00:51.867
-The mother closes on the rendezvous point ahead of the child (16x).
+00:00:25.410 --> 00:00:32.450
+Early in the survey it requests a charge, and the two aircraft agree on a meeting point along its route.
 
-00:00:51.867 --> 00:01:25.733
-Real time: vision-guided approach, alignment and descent; the docking puck seats in the cone and the electro-permanent magnet latches.
+00:00:35.800 --> 00:00:40.371
+The mother spools up its rotors, lifts off and turns towards the meeting point.
 
-00:01:25.733 --> 00:01:44.233
-Docked: the mother carries the child along the survey line and charges it from the fuel cell (20x). The page scrolls to the telemetry and powertrain traces.
+00:00:44.600 --> 00:00:47.338
+It reaches the meeting point ahead of the child.
 
-00:01:44.233 --> 00:02:14.233
-Real time: charging ends, the magnet releases, and the child lifts off the deck and separates.
+00:00:54.000 --> 00:00:59.889
+In real time, the child approaches, aligns itself by camera, and descends towards the deck.
 
-00:02:14.233 --> 00:02:21.833
-The child finishes the survey on its own (60x) while the mother flies back.
+00:01:15.500 --> 00:01:18.572
+A puck under the child settles into a conical seat,
 
-00:02:21.833 --> 00:02:33.333
-Return to base (4x); the mother is already back on its skids.
+00:01:18.572 --> 00:01:22.777
+and an electro-permanent magnet locks the two aircraft together.
 
-00:02:33.333 --> 00:02:47.800
-The child lines up on its ground stand with the downward camera and settles onto it (2x); the simulation stops when both vehicles are on the ground.
+00:01:26.400 --> 00:01:32.465
+While docked, the mother carries the child along the survey line and charges it from the fuel cell.
 
-00:02:47.800 --> 00:02:58.800
-Plan view and energy audit of the run: hydrogen used, energy delivered to the child, and the comparison with ground charging.
+00:01:32.465 --> 00:01:36.246
+The page then scrolls to the telemetry and power traces.
+
+00:01:50.000 --> 00:01:53.810
+Charging continues as the pair follows the survey line.
+
+00:01:58.800 --> 00:02:03.304
+The magnet then releases, and the child lifts off the deck and separates.
+
+00:02:14.600 --> 00:02:18.788
+The child finishes the survey on its own while the mother flies home.
+
+00:02:22.300 --> 00:02:26.036
+The child returns to base, where the mother has already landed.
+
+00:02:34.000 --> 00:02:37.195
+Its downward camera lines it up with the ground stand,
+
+00:02:37.195 --> 00:02:40.739
+and the run ends once both aircraft are on the ground.
+
+00:02:48.400 --> 00:02:57.510
+In this run, the mother used 0.84 kg of hydrogen and delivered 662 Wh to the child battery.
