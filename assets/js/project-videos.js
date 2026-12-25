@@ -25,7 +25,8 @@ window.ProjectVideos = (() => {
       video.preload = 'none';
       video.poster = item.poster;
       const useMobile = !!item.mobileSrc && window.matchMedia('(max-width: 850px), (pointer: coarse)').matches;
-      video.src = useMobile ? item.mobileSrc : item.src;
+      const phoneSrc = item.lowSrc || item.mobileSrc;
+      video.src = useMobile ? phoneSrc : item.src;
       if (item.captions) {
         const track = document.createElement('track');
         track.kind = 'captions';
@@ -36,7 +37,7 @@ window.ProjectVideos = (() => {
       }
       video.setAttribute('aria-labelledby', titleId);
       video.setAttribute('aria-describedby', descId);
-      const error = textNode('p', 'project-video__error', 'Video could not load. Please check your connection and reload the page.');
+      const error = textNode('p', 'project-video__error', 'This video could not load here. Use the link below to open the file directly.');
       error.hidden = true;
       error.setAttribute('role', 'status');
       video.addEventListener('error', () => { error.hidden = false; });
@@ -52,7 +53,9 @@ window.ProjectVideos = (() => {
       heading.id = titleId;
       const description = textNode('p', '', item.description);
       description.id = descId;
-      body.append(meta, heading, description);
+      const direct = textNode('a', 'project-video__direct', 'Open the video file directly ↗');
+      direct.href = useMobile ? item.mobileSrc : item.src;
+      body.append(meta, heading, description, direct);
       card.append(screen, body);
       grid.append(card);
     });
