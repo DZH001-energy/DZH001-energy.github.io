@@ -236,12 +236,12 @@ const SITE = {
       title: "Robotic aero-engine blade grinding cell",
       category: "Isaac Sim robotic finishing",
       duration: "1 min 15 s",
-      src: "ceaise-lab/assets/videos/blade-grinding.mp4?v=2",
-      mobileSrc: "ceaise-lab/assets/videos/blade-grinding-720p.mp4?v=2",
-      lowSrc: "ceaise-lab/assets/videos/blade-grinding-480p.mp4?v=1",
+      src: "ceaise-lab/assets/videos/blade-grinding.mp4?v=3",
+      mobileSrc: "ceaise-lab/assets/videos/blade-grinding-720p.mp4?v=3",
+      lowSrc: "ceaise-lab/assets/videos/blade-grinding-480p.mp4?v=2",
       poster: "ceaise-lab/assets/posters/thumb/blade-grinding.webp",
       captions: "ceaise-lab/assets/captions/blade-grinding.vtt?v=2",
-      authors: "Dr. Zhihua Deng, Dr. Bin Miao, Prof. Siew Hwa Chan",
+      authors: "Dr. Zhihua Deng, Dr. Tingyang Chen, Assoc. Prof. Zhenhua Cai, Dr. Bin Miao, Prof. Siew Hwa Chan",
       description: "An Isaac Sim model of an ABB IRB 1200-5/0.9 cell that grinds three Ti-6Al-4V blades (120 mm span) on fixed stations, changing tools from a hanger rack: a Gocator 2140 line-laser scanner, a force-controlled contact-wheel head and a narrow belt head for root fillets. In the full 1300 s simulated sequence the PhysX check finds no collisions, a force-control RMS error of 0.66 N and a 99th-percentile tool-centre-point (TCP) tracking error of 0.211 mm; in the simulated re-measurement, 90.8–91.6 % of points lie within ±50 µm of the target. Only about 45 % of the leading- and trailing-edge area is covered in this version. Shown: calibration scan, automatic tool change, substrate grinding with coolant, root-fillet finishing, a ceramic-coating polishing scenario, re-measurement and the deviation map."
     },
     {
