@@ -1,7 +1,7 @@
 # Research demonstrations — credits updated 28 October 2026
 
 > Since 25 December 2026 the home page plays the narrated videos in `ceaise-lab/assets/videos/` (full size, `-720p` and `-480p`).
-> The files in this folder are earlier silent versions; superseded cuts without any page reference were removed.
+> The earlier silent MP4 files described below were removed from this folder on 31 December 2026 because no page used them; they remain in the git history. Posters and captions are kept.
 
 Three H.264 MP4 recordings, 30 fps, without audio. The AEM and robotic-lab
 videos are 60 seconds; the complete UAV mission is not limited to 60 seconds.
