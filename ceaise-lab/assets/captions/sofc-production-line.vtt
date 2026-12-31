@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00:04.038 --> 00:00:09.108
+This is a digital model of a pilot line for solid oxide fuel cell stacks.
+
+00:00:09.700 --> 00:00:13.600
+It runs from incoming powders to tested and packed stacks.
+
+00:00:16.585 --> 00:00:22.565
+Each powder lot is sampled for particle size, surface area, phase and moisture.
+
+00:00:22.800 --> 00:00:28.900
+Accepted lots are dried at 105 °C and passed through a 100-mesh sieve.
+
+00:00:29.605 --> 00:00:33.405
+During development, X-ray diffraction confirms the phases.
+
+00:00:33.930 --> 00:00:40.060
+The microstructure is examined in cross-section, and button cells are used to assess electrochemical performance.
+
+00:00:41.892 --> 00:00:49.542
+Each cell consists of an anode support, an anode functional layer, an electrolyte, a barrier layer and a cathode.
+
+00:00:50.430 --> 00:00:53.660
+The sintered electrolyte is 8 µm thick.
+
+00:00:54.855 --> 00:00:59.555
+Nickel oxide is weighed in a negative-pressure enclosure to contain dust.
+
+00:01:01.100 --> 00:01:06.620
+Ball milling takes 24 h for dispersion and 12 h after binder addition.
+
+00:01:09.195 --> 00:01:13.535
+After vacuum de-airing, the slurry is cast under a doctor blade.
+
+00:01:14.518 --> 00:01:21.498
+At 0.5 m/min through four drying zones, the dry tape is 250 µm thick.
+
+00:01:23.400 --> 00:01:30.260
+Two green tapes are laminated at 75 °C and 22.6 MPa for 20 min.
+
+00:01:30.260 --> 00:01:36.050
+The laminate is blanked into 150 mm squares, allowing for sintering shrinkage.
+
+00:01:36.400 --> 00:01:41.520
+Printing pastes are blended in a planetary mixer, then three-roll milled.
+
+00:01:41.700 --> 00:01:45.040
+Fineness and rheology must pass before printing.
+
+00:01:47.528 --> 00:01:52.138
+The first screen printer applies the anode functional layer, which is then dried.
+
+00:01:52.460 --> 00:01:58.970
+The second applies the yttria-stabilised zirconia electrolyte; weight and appearance are checked after each print.
+
+00:02:00.400 --> 00:02:06.850
+Green cells rest on setters under flattening plates, at a load of 1.9 g/cm².
+
+00:02:08.138 --> 00:02:14.208
+Slow heating at 40 °C/h removes the binder without cracking or delamination.
+
+00:02:15.158 --> 00:02:20.878
+Co-firing at 1400 °C for 5 h then densifies the electrolyte.
+
+00:02:22.355 --> 00:02:29.585
+After firing, dimensions and warpage are measured on every cell; the warpage limit is 0.3 mm.
+
+00:02:30.525 --> 00:02:38.000
+A doped-ceria (GDC) barrier layer is printed and fired at 1300 °C for 3 h.
+
+00:02:38.000 --> 00:02:45.080
+The LSCF perovskite cathode is then printed and fired at 1080 °C for 3 h.
+
+00:02:45.625 --> 00:02:50.145
+Every cell is checked for appearance, warpage and helium leak rate.
+
+00:02:51.000 --> 00:02:55.320
+Cells with electrolyte pinholes or cracks are rejected and segregated.
+
+00:02:58.385 --> 00:03:03.165
+Sample cells from each batch undergo I-V and impedance testing.
+
+00:03:04.775 --> 00:03:07.325
+The curves shown are model results.
+
+00:03:10.000 --> 00:03:15.150
+A contact layer on the cathode lowers its contact resistance to the interconnect.
+
+00:03:17.100 --> 00:03:20.600
+It is stacked dry and sinters during stack joining.
+
+00:03:23.460 --> 00:03:28.440
+The interconnect is made from 0.5 mm ferritic stainless steel.
+
+00:03:28.513 --> 00:03:32.612
+A servo press forms the channels; a laser trims the edges.
+
+00:03:34.168 --> 00:03:40.218
+Cell frames, 0.3 mm thick, are blanked, pierced and deburred.
+
+00:03:40.745 --> 00:03:45.115
+Nickel mesh is levelled and cut to size for the anode-side current collector.
+
+00:03:46.210 --> 00:03:51.290
+Metal parts are cleaned ultrasonically in acetone and ethanol, 10 min each.
+
+00:03:52.390 --> 00:03:59.280
+They are rinsed in deionised water and dried in hot air; solvent tanks have local exhaust and explosion-proof equipment.
+
+00:04:01.900 --> 00:04:07.400
+In a ventilated booth, a robot sprays manganese-cobalt spinel on the air side.
+
+00:04:09.355 --> 00:04:14.185
+The coating limits chromium evaporation; sealing faces stay masked.
+
+00:04:15.900 --> 00:04:20.720
+The coating is heat-treated in air at 900 °C for 2 h.
+
+00:04:20.800 --> 00:04:26.040
+After cooling, thickness, adhesion and area-specific resistance are measured.
+
+00:04:29.332 --> 00:04:33.022
+Nickel mesh is spot-welded to the fuel side of the interconnect.
+
+00:04:34.105 --> 00:04:39.435
+Each interconnect is helium-tested and marked with a 2D code for traceability.
+
+00:04:40.740 --> 00:04:47.100
+Sealing glass is melted at 1500 °C for 1 h and quenched in deionised water.
+
+00:04:48.250 --> 00:04:52.400
+The frit is milled and mixed with zirconia fibre to make sealing paste.
+
+00:04:54.568 --> 00:04:59.118
+A dispenser applies sealing paste along the outer contour and gas ports.
+
+00:04:59.550 --> 00:05:04.000
+Beads must be continuous, without gaps or build-up at corners.
+
+00:05:05.400 --> 00:05:08.480
+The beads are dried at 80 °C.
+
+00:05:08.600 --> 00:05:12.940
+A laser line profiler checks bead height, width and gaps.
+
+00:05:16.400 --> 00:05:22.320
+Each repeating unit has an interconnect, nickel mesh, frame, cell and seals.
+
+00:05:25.025 --> 00:05:30.975
+Fuel and air enter through ports on one side and leave on the other; current flows along the stack.
+
+00:05:33.220 --> 00:05:37.760
+End plates are face-milled, then drilled and reamed for tie rods.
+
+00:05:38.120 --> 00:05:42.290
+Six gas ports are TIG-welded, and each one is leak-tested.
+
+00:05:44.400 --> 00:05:48.200
+A robot stacks all 119 repeating units.
+
+00:05:49.740 --> 00:05:54.800
+Vacuum cups handle the parts; an alignment fixture keeps the layers in register.
+
+00:05:55.660 --> 00:05:59.870
+Part and layer numbers are recorded together; playback is sped up.
+
+00:06:02.090 --> 00:06:07.850
+Before joining, the stack is pre-loaded in steps, and its height is measured at four corners.
+
+00:06:07.940 --> 00:06:11.830
+Short circuits and leaks are checked now, and again after joining.
+
+00:06:13.282 --> 00:06:19.472
+Under a 4 kN load, the stack is joined at 850 °C for 8 h.
+
+00:06:20.552 --> 00:06:27.992
+After a nitrogen purge, hydrogen content is raised stepwise at 800 °C to reduce NiO to Ni.
+
+00:06:29.400 --> 00:06:36.135
+The stack is tested at 720 °C and 27 A, with every cell voltage monitored.
+
+00:06:36.135 --> 00:06:42.645
+The model predicts a stack voltage of 105.5 V and a power of 2.85 kW.
+
+00:06:43.400 --> 00:06:48.550
+After cooling, the gas ports are capped and the stack is packed in a cushioned crate.
+
+00:06:48.600 --> 00:06:52.840
+Batch, furnace and test records are supplied with it for traceability.
