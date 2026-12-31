@@ -22,10 +22,14 @@ vm.runInContext(fs.readFileSync(path.join(__dirname, '../assets/js/content.js'),
 const entries = sandbox.window.fixtures;
 const render = sandbox.window.ProjectVideos.render;
 for (const entry of entries) {
-  for (const field of ['src', 'poster', 'captions']) {
-    assert.ok(fs.existsSync(path.join(__dirname, '..', entry[field])), `Missing published ${field}: ${entry[field]}`);
+  // Video files live in the separate ceaise-media repository (published on the same origin).
+  for (const field of ['src', 'mobileSrc', 'lowSrc']) {
+    assert.match(entry[field], /^https:\/\/dzh001-energy\.github\.io\/ceaise-media\/videos\/[a-z0-9-]+\.mp4\?v=\d+$/);
   }
-  const captions = fs.readFileSync(path.join(__dirname, '..', entry.captions), 'utf8');
+  for (const field of ['poster', 'captions']) {
+    assert.ok(fs.existsSync(path.join(__dirname, '..', entry[field].split('?')[0])), `Missing published ${field}: ${entry[field]}`);
+  }
+  const captions = fs.readFileSync(path.join(__dirname, '..', entry.captions.split('?')[0]), 'utf8');
   assert.ok(captions.startsWith('WEBVTT'));
   for (const line of entry.transcript || []) {
     assert.ok(captions.includes(line), 'Source transcript and video caption text must agree');
