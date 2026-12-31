@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:04.200 --> 00:00:10.871
+This digital production line builds 100 kW anion exchange membrane water electrolyser stacks.
+
+00:00:10.981 --> 00:00:15.541
+Its 25 stations run from catalyst synthesis to the factory test.
+
+00:00:16.567 --> 00:00:21.617
+Screening starts with small electrode samples prepared by ultrasonic spray coating.
+
+00:00:21.727 --> 00:00:28.441
+A rotating disk electrode measures oxygen evolution activity; X-ray diffraction confirms the phase.
+
+00:00:29.333 --> 00:00:35.514
+The anode catalyst is nickel-iron layered double hydroxide, synthesised by co-precipitation.
+
+00:00:35.624 --> 00:00:40.759
+Metal salt solution and alkali are fed together while the pH is held near 10.
+
+00:00:41.667 --> 00:00:47.656
+The precipitate is filtered and washed until the filtrate is below 50 µS/cm.
+
+00:00:47.766 --> 00:00:53.015
+It is vacuum dried at 60 °C, milled and passed through a 200-mesh sieve.
+
+00:00:53.933 --> 00:01:02.477
+The nickel-molybdenum cathode catalyst is reduced at 500 °C for 2 hours in 5% hydrogen in argon.
+
+00:01:02.706 --> 00:01:07.500
+After cooling, it is passivated in 1% oxygen before unloading.
+
+00:01:08.400 --> 00:01:14.175
+Catalyst, ionomer and solvent are mixed by high-shear dispersing, then refined in a bead mill.
+
+00:01:14.285 --> 00:01:19.101
+The ink is de-aired under vacuum and released to coating after a rheology check.
+
+00:01:20.033 --> 00:01:28.518
+The membrane is cast roll to roll. A first coat goes onto the release liner and an ePTFE reinforcement is laid into it.
+
+00:01:28.628 --> 00:01:34.232
+A second coat fully wets the reinforcement, and four oven zones dry the film step by step.
+
+00:01:34.472 --> 00:01:39.266
+An inline gauge monitors the dry thickness of about 80 µm.
+
+00:01:40.167 --> 00:01:47.158
+Two ion exchange stages in 1 M potassium hydroxide convert the membrane to the hydroxide form.
+
+00:01:47.268 --> 00:01:52.551
+It is rinsed with deionised water under nitrogen, which keeps carbon dioxide out.
+
+00:01:53.533 --> 00:02:00.502
+An oscillating knife cuts the wet membrane into 176 mm squares for the vacuum gripper.
+
+00:02:00.612 --> 00:02:05.608
+The sheets are stored wet in potassium hydroxide to prevent drying and cracking.
+
+00:02:06.533 --> 00:02:12.927
+The nickel fibre felt substrate is degreased, rinsed, and etched in hydrochloric acid to remove oxide.
+
+00:02:13.037 --> 00:02:16.353
+Two deionised water rinses and hot-air drying follow.
+
+00:02:17.333 --> 00:02:24.132
+A slot die coats the ink evenly onto the felt at a design loading of 3 mg/cm².
+
+00:02:24.449 --> 00:02:29.529
+After infrared and hot-air drying, X-ray fluorescence checks the loading inline.
+
+00:02:31.300 --> 00:02:38.547
+The electrode is calendered to thickness, slit, and laser cut into 158.1 mm squares.
+
+00:02:38.908 --> 00:02:44.342
+A vision system checks size and burrs, and a magnetic gripper stacks the accepted parts.
+
+00:02:45.333 --> 00:02:52.026
+Samples from every batch are tested in a 25 cm² single cell at 60 °C.
+
+00:02:52.272 --> 00:02:57.600
+The batch is released only after its polarisation curve and impedance are accepted.
+
+00:02:58.500 --> 00:03:05.214
+Bipolar plates are pierced and blanked from levelled 316L stainless steel coil, 0.5 mm thick.
+
+00:03:05.334 --> 00:03:09.467
+Cameras inspect every plate for outline, port position and burrs.
+
+00:03:10.367 --> 00:03:15.310
+The plates are nickel plated for resistance to alkali and low contact resistance.
+
+00:03:15.420 --> 00:03:21.452
+They are degreased, rinsed, acid activated and strike plated, with thorough rinsing between chemistries.
+
+00:03:21.563 --> 00:03:26.442
+A nickel sulfamate bath then builds 10 µm in about 13 minutes.
+
+00:03:27.600 --> 00:03:33.375
+The flow field is expanded nickel: thin sheet is slit and stretched into diamond openings.
+
+00:03:33.485 --> 00:03:38.727
+The mesh is flattened to 1.2 mm and sheared to the size of the electrode.
+
+00:03:39.633 --> 00:03:46.347
+Cell frames are injection moulded in glass-fibre reinforced PPS, an alkali-resistant insulator.
+
+00:03:46.457 --> 00:03:54.536
+The resin is pre-dried and the mould runs near 140 °C. A gantry robot turns each frame onto the belt.
+
+00:03:55.467 --> 00:04:02.330
+EPDM gaskets are compression moulded and cured at 175 °C.
+
+00:04:02.440 --> 00:04:06.573
+A press-in head follows the groove so that every port is sealed separately.
+
+00:04:07.500 --> 00:04:13.233
+The end plates carry the clamping load of the stack. A machining centre drills ten tie-rod holes.
+
+00:04:13.343 --> 00:04:17.113
+A coordinate measuring machine checks flatness and hole positions.
+
+00:04:18.067 --> 00:04:24.952
+Before assembly, plates, meshes and frames are washed, rinsed in deionised water and dried by air knives.
+
+00:04:25.062 --> 00:04:28.554
+Cleanliness directly affects sealing and electrode life.
+
+00:04:29.667 --> 00:04:36.722
+Each cell is built around the membrane, with an electrode, nickel mesh and frame on each side, between bipolar plates.
+
+00:04:36.910 --> 00:04:43.134
+Zero-gap electrodes press against the membrane. The cell pitch is 3.78 mm.
+
+00:04:44.033 --> 00:04:48.578
+The layers are placed automatically in sequence, positioned by machine vision.
+
+00:04:48.748 --> 00:04:54.310
+Ultrasonic welding around the frame seals membrane and electrodes into one cartridge.
+
+00:04:54.420 --> 00:04:59.300
+Every cartridge is leak tested with nitrogen, and rejects never reach the stack.
+
+00:05:00.200 --> 00:05:05.826
+A six-axis robot alternates bipolar plates and cartridges and stacks them along guide rods.
+
+00:05:06.138 --> 00:05:13.343
+The camera cuts to cell 200. At an estimated 10 s per pick, a full stack takes about 1.1 hours.
+
+00:05:13.453 --> 00:05:17.733
+The top end plate is then hoisted on to complete the 200-cell stack.
+
+00:05:18.633 --> 00:05:25.277
+The press loads the stack to about 84 kN, covering the active area, gaskets and internal pressure.
+
+00:05:25.507 --> 00:05:31.176
+Ten M16 tie rods are tightened in a cross pattern to about 27 N·m.
+
+00:05:31.286 --> 00:05:35.866
+A tilting frame then turns the stack to its horizontal operating position.
+
+00:05:36.767 --> 00:05:41.945
+External leakage and crossover are checked with nitrogen before the insulation test.
+
+00:05:42.081 --> 00:05:47.600
+The hydrostatic test runs at 4.5 bar, 1.5 times design pressure.
+
+00:05:48.500 --> 00:05:54.318
+The 100 kW test bench has separate potassium hydroxide loops for anode and cathode.
+
+00:05:54.438 --> 00:06:00.000
+Hydrogen and oxygen are separated, cooled, dried and vented at controlled pressure.
+
+00:06:00.900 --> 00:06:06.441
+Under applied current, water is reduced at the cathode to hydrogen and hydroxide ions.
+
+00:06:06.551 --> 00:06:11.959
+Hydroxide ions cross the membrane to the anode and are oxidised to oxygen and water.
+
+00:06:12.900 --> 00:06:18.994
+After conditioning at 60 °C, the current is stepped up to record the polarisation curve.
+
+00:06:19.104 --> 00:06:27.833
+Rated output is about 22.9 Nm³/h of hydrogen at 274 A and 365 V.
+
+00:06:27.943 --> 00:06:31.691
+These model values require calibration with measured data.
+
+00:06:32.767 --> 00:06:38.990
+After passing, the stack is drained and purged with nitrogen, and four blind caps close the ports.
+
+00:06:40.637 --> 00:06:46.967
+It is lowered into a crate and secured, with its test report and traceability record, ready for shipment.
